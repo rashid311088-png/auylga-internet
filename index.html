@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ауылға интернет — Сымсыз интернет жобасы</title>
+<meta name="description" content="Спутниктік интернет пен Wi-Fi PtMP радиожелісі арқылы ауылдық елді мекендерді интернетпен қамту жобасы.">
+<style>
+:root{--navy:#10233f;--blue:#1769aa;--sky:#eaf4ff;--green:#18845b;--ink:#182536;--muted:#617187;--line:#dce5ef;--bg:#f6f9fc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{max-width:1160px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:800;color:var(--navy);font-size:18px;text-decoration:none}.brand span{color:var(--blue)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{font-size:14px;color:var(--muted);text-decoration:none;font-weight:600}nav a:hover{color:var(--blue)}
+.hero{background:linear-gradient(120deg,#10233f 0%,#155b91 65%,#168b83 100%);color:white;padding:78px 22px 70px}
+.wrap{max-width:1160px;margin:auto}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}
+.eyebrow{color:#a9dcff;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;margin:15px 0 20px;max-width:760px}
+.hero p{font-size:18px;color:#e0edf8;max-width:680px}
+.btn{display:inline-block;padding:13px 20px;border-radius:10px;background:#fff;color:var(--navy);font-weight:800;text-decoration:none;margin:12px 10px 0 0}
+.btn.secondary{background:transparent;border:1px solid #b8d7ef;color:white}
+.hero-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:26px;backdrop-filter:blur(8px)}
+.hero-card .big{font-size:40px;font-weight:800}.hero-card small{color:#d6e8f5}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.stat{background:rgba(255,255,255,.1);padding:13px;border-radius:12px}.stat b{display:block;font-size:21px}.stat span{font-size:12px;color:#d8e8f5}
+section{padding:68px 22px}.soft{background:var(--bg)}
+.section-head{max-width:720px;margin-bottom:28px}.kicker{color:var(--blue);font-size:12px;letter-spacing:1.6px;text-transform:uppercase;font-weight:800}
+h2{font-size:clamp(27px,3.5vw,38px);line-height:1.2;margin:8px 0 12px;color:var(--navy)}
+.lead{color:var(--muted);font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 5px 18px rgba(16,35,63,.04)}
+.icon{width:42px;height:42px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font-size:22px;margin-bottom:13px}
+.card h3{margin:5px 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:14px}
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:12px;margin:24px 0}
+.node{border:1px solid var(--line);background:white;border-radius:14px;padding:18px;text-align:center;min-height:112px;display:flex;flex-direction:column;justify-content:center}
+.node b{color:var(--navy)}.node span{font-size:13px;color:var(--muted)}.arrow{font-size:26px;color:var(--blue)}
+.sectors{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px 0}
+.sector{background:#eaf4ff;border:1px solid #cfe2f4;border-radius:12px;text-align:center;padding:15px;font-weight:700;color:#155b91}
+.home-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.home{border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center;background:#fff;font-size:14px;font-weight:700}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:white}
+table{border-collapse:collapse;width:100%;min-width:650px}th,td{padding:13px 15px;text-align:left;border-bottom:1px solid var(--line);font-size:14px}th{background:#eef5fb;color:var(--navy)}td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}tr:last-child td{border-bottom:0}.total td{font-weight:800;background:#f0f7ff;color:var(--navy)}
+.note{border-left:4px solid #e0a12b;background:#fff8e9;padding:16px 18px;border-radius:8px;color:#66502a;margin-top:18px;font-size:14px}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{padding:20px;border-radius:14px;background:white;border:1px solid var(--line)}.num{font-size:12px;font-weight:800;color:var(--blue);letter-spacing:1px}
+.cta{background:var(--navy);color:#fff;border-radius:20px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:25px}.cta h2{color:#fff}.cta p{color:#d1dfed;margin-bottom:0}
+footer{background:#0b1a2e;color:#b8c7d8;padding:30px 22px;font-size:13px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){nav{display:none}.hero-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr}.arrow{transform:rotate(90deg);text-align:center}.sectors{grid-template-columns:repeat(2,1fr)}.home-grid{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:1fr 1fr}.cta{display:block}}
+@media(max-width:520px){.cards,.timeline{grid-template-columns:1fr}.hero{padding-top:55px}.stats{grid-template-columns:1fr 1fr}.hero-card .big{font-size:32px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="brand" href="#">АУЫЛҒА <span>ИНТЕРНЕТ</span></a>
+<nav><a href="#about">Жоба туралы</a><a href="#scheme">Схема</a><a href="#equipment">Жабдықтар</a><a href="#budget">Смета</a><a href="#stages">Кезеңдер</a></nav>
+</div></header>
+
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<div class="eyebrow">Цифрлық ауыл • Сымсыз байланыс</div>
+<h1>Әр үйге қолжетімді интернет</h1>
+<p>Спутниктік интернет пен радиотехнологияны біріктіріп, ауылдық елді мекендерді заманауи байланыспен қамту жобасы.</p>
+<a class="btn" href="#scheme">Жоба схемасын көру</a>
+<a class="btn secondary" href="#budget">Сметамен танысу</a>
+<div class="stats">
+<div class="stat"><b>300–500</b><span>қамтылатын үй</span></div>
+<div class="stat"><b>Wi‑Fi PtMP</b><span>сымсыз тарату</span></div>
+<div class="stat"><b>1 орталық</b><span>басқару торабы</span></div>
+</div>
+</div>
+<div class="hero-card">
+<div style="font-size:13px;color:#b9def8;font-weight:700">АЛДЫН АЛА ИНВЕСТИЦИЯЛЫҚ БАҒА</div>
+<div class="big">53,45 млн ₸</div>
+<small>500 абонентке дейінгі желіге арналған бастапқы жоспарлық есеп. Нақты құн техникалық зерттеу мен коммерциялық ұсыныстардан кейін бекітіледі.</small>
+<hr style="border:0;border-top:1px solid rgba(255,255,255,.25);margin:22px 0">
+<div style="font-weight:700">Жобаның негізгі шешімі</div>
+<p style="font-size:14px;margin-bottom:0">Спутниктік арна → орталық басқару торабы → секторлық радиостанциялар → абоненттік қабылдағыш → үй ішіндегі Wi‑Fi.</p>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="wrap">
+<div class="section-head"><div class="kicker">Жоба туралы</div><h2>Ауылдың цифрлық мүмкіндігін кеңейту</h2><p class="lead">Жобаның мақсаты — ауыл тұрғындарына, әлеуметтік нысандарға және жергілікті кәсіпкерлерге интернетке қолжетімділікті арттыру.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">🏡</div><h3>Тұрғын үйлер</h3><p>Ауыл аумағындағы 300–500 үйге абоненттік қабылдағыш арқылы интернет жеткізу.</p></div>
+<div class="card"><div class="icon">🏫</div><h3>Әлеуметтік нысандар</h3><p>Мектеп, әкімдік, медициналық пункт сияқты нысандарды желіге қосу мүмкіндігі.</p></div>
+<div class="card"><div class="icon">📶</div><h3>Сымсыз тарату</h3><p>Әр үйге жеке оптикалық кабель тартпай, радиожелі арқылы соңғы нүктеге қосылу.</p></div>
+</div>
+</div>
+</section>
+
+<section id="scheme" class="soft">
+<div class="wrap">
+<div class="section-head"><div class="kicker">Техникалық шешім</div><h2>Интернет тарату схемасы</h2><p class="lead">Желі орталық тораптан басталып, секторлық радиостанциялар арқылы ауылдағы абоненттерге таратылады.</p></div>
+<div class="flow">
+<div class="node"><div style="font-size:28px">🛰️</div><b>Спутниктік интернет</b><span>Оператор терминалы және интернет арнасы</span></div>
+<div class="arrow">→</div>
+<div class="node"><div style="font-size:28px">🖧</div><b>Орталық байланыс торабы</b><span>Маршрутизатор • Firewall • UPS</span></div>
+<div class="arrow">→</div>
+<div class="node"><div style="font-size:28px">📡</div><b>Орталық мұнара</b><span>Секторлық базалық радиостанциялар</span></div>
+</div>
+<div style="text-align:center;font-weight:800;color:var(--navy);margin:22px 0 10px">Секторлық радиожелі (жоспарлық конфигурация)</div>
+<div class="sectors"><div class="sector">Сектор 01</div><div class="sector">Сектор 02</div><div class="sector">Сектор 03</div><div class="sector">Сектор 04</div><div class="sector">Сектор 05</div><div class="sector">Сектор 06</div><div class="sector">Сектор 07</div><div class="sector">Сектор 08</div></div>
+<div style="text-align:center;color:var(--muted);font-size:14px;margin:12px 0">↓ Абоненттік сыртқы қабылдағыштар ↓</div>
+<div class="home-grid"><div class="home">🏠 Тұрғын үй</div><div class="home">🏠 Тұрғын үй</div><div class="home">🏠 Тұрғын үй</div><div class="home">🏠 Тұрғын үй</div></div>
+<div class="note"><b>Техникалық ескерту:</b> 8 сектор — бастапқы жобалық болжам, соңғы шешім емес. Нақты сектор саны мен жиіліктер радиожоспарлау, көріну аймағы, кедергілер және жабдықтың рұқсат етілген параметрлері бойынша анықталады. 500 үйге қызмет көрсету үшін спутниктік арнаның жиынтық өткізу қабілеті бөлек есептелуі тиіс.</div>
+</div>
+</section>
+
+<section id="equipment">
+<div class="wrap">
+<div class="section-head"><div class="kicker">Жабдықтар</div><h2>Негізгі жабдықтар тізімі</h2><p class="lead">Төмендегі тізім — алдын ала конфигурация. Нақты модельдер мен саны жобалау және жеткізушілердің ұсынысы бойынша бекітіледі.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">🛰️</div><h3>Спутниктік терминалдар</h3><p>Интернетті қабылдау және орталық желіге беру. Қызметтік келісім мен өткізу қабілеті алдын ала расталады.</p></div>
+<div class="card"><div class="icon">🧭</div><h3>Маршрутизатор және Firewall</h3><p>Абоненттерді басқару, трафикті бөлу, қауіпсіздік және желіні бақылау.</p></div>
+<div class="card"><div class="icon">📡</div><h3>PtMP базалық станциялары</h3><p>Секторлық радиостанциялар мен бағытталған антенналар ауыл аумағын қамтуға арналған.</p></div>
+<div class="card"><div class="icon">📶</div><h3>Абоненттік CPE</h3><p>Әр үйге орнатылатын сыртқы қабылдағыш. Көріну аймағы мен сигнал деңгейі тексеріледі.</p></div>
+<div class="card"><div class="icon">📡</div><h3>Үй ішіндегі Wi‑Fi роутер</h3><p>Қабылданған интернетті тұрғын үй ішіндегі құрылғыларға таратады.</p></div>
+<div class="card"><div class="icon">🔋</div><h3>Қуат және қорғаныс</h3><p>UPS, аккумулятор, сыртқы шкаф, жерге тұйықтау және найзағайдан қорғау.</p></div>
+</div>
+</div>
+</section>
+
+<section id="budget" class="soft">
+<div class="wrap">
+<div class="section-head"><div class="kicker">Қаржылық жоспар</div><h2>Алдын ала смета</h2><p class="lead">Бастапқы есеп 500 абонентке дейінгі желіге арналған. Барлық сома — теңгемен, жоспарлық бағалау.</p></div>
+<div class="table-wrap"><table>
+<thead><tr><th>№</th><th>Жабдық / жұмыс атауы</th><th>Саны</th><th>Сома</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Спутниктік қабылдау кешені</td><td>5</td><td>1 750 000 ₸</td></tr>
+<tr><td>2</td><td>Басқару маршрутизаторы</td><td>1</td><td>1 200 000 ₸</td></tr>
+<tr><td>3</td><td>Базалық радиостанциялар</td><td>8</td><td>1 303 200 ₸</td></tr>
+<tr><td>4</td><td>Секторлық антенналар</td><td>8</td><td>1 600 000 ₸</td></tr>
+<tr><td>5</td><td>Абоненттік қабылдағыштар</td><td>500</td><td>25 000 000 ₸</td></tr>
+<tr><td>6</td><td>Үй ішіндегі Wi‑Fi роутерлер</td><td>500</td><td>6 000 000 ₸</td></tr>
+<tr><td>7</td><td>PoE коммутаторлар</td><td>3</td><td>900 000 ₸</td></tr>
+<tr><td>8</td><td>UPS және аккумулятор жүйесі</td><td>1 жиынтық</td><td>1 200 000 ₸</td></tr>
+<tr><td>9</td><td>Антенналық мұнара</td><td>1</td><td>4 000 000 ₸</td></tr>
+<tr><td>10</td><td>Кабель, шкаф, найзағайдан қорғау</td><td>1 жиынтық</td><td>1 500 000 ₸</td></tr>
+<tr><td>11</td><td>Монтаж және іске қосу</td><td>1</td><td>4 000 000 ₸</td></tr>
+<tr><td>12</td><td>Жобалау және техникалық зерттеу</td><td>1</td><td>1 000 000 ₸</td></tr>
+<tr><td>13</td><td>Қосымша шығындар қоры</td><td>1</td><td>4 000 000 ₸</td></tr>
+<tr class="total"><td colspan="3">ЖАЛПЫ ЖОСПАРЛЫҚ БЮДЖЕТ</td><td>53 453 200 ₸</td></tr>
+</tbody></table></div>
+<div class="note"><b>Маңызды:</b> бұл ресми смета немесе жеткізушінің бекітілген бағасы емес. Салық, жеткізу, құрылыс, лицензиялау/рұқсат рәсімдері және спутниктік интернеттің ай сайынғы төлемі бөлек нақтыланады. Сатып алу алдында кемінде үш коммерциялық ұсыныс алу ұсынылады.</div>
+</div>
+</section>
+
+<section id="stages">
+<div class="wrap">
+<div class="section-head"><div class="kicker">Іске асыру</div><h2>Жобаны орындау кезеңдері</h2><p class="lead">Жобаны кезең-кезеңімен іске асыру сапаны, қамту деңгейін және шығындарды бақылауға мүмкіндік береді.</p></div>
+<div class="timeline">
+<div class="step"><div class="num">01 • ЗЕРТТЕУ</div><h3>Аумақты зерттеу</h3><p>Үйлер картасы, жер бедері, радиокөріну және электрмен жабдықтау жағдайын тексеру.</p></div>
+<div class="step"><div class="num">02 • ЖОБАЛАУ</div><h3>Техникалық жоба</h3><p>Радиожоспарлау, өткізу қабілеті, жиілік және рұқсат талаптарын анықтау.</p></div>
+<div class="step"><div class="num">03 • САТЫП АЛУ</div><h3>Жабдық жеткізу</h3><p>Оператор және жабдық жеткізушілермен шарт жасасу.</p></div>
+<div class="step"><div class="num">04 • ҚҰРЫЛЫС</div><h3>Монтаж жұмыстары</h3><p>Мұнара, қорғаныс жүйесі, орталық торап және радиостанцияларды орнату.</p></div>
+<div class="step"><div class="num">05 • ҚОСУ</div><h3>Абоненттерді қосу</h3><p>Үйлерге CPE және Wi‑Fi роутер орнатып, қызметті іске қосу.</p></div>
+<div class="step"><div class="num">06 • БАҚЫЛАУ</div><h3>Тестілеу</h3><p>Жылдамдық, кідіріс, тұрақтылық және қамту аумағын өлшеу.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap"><div class="cta"><div><div class="kicker" style="color:#9bd5ff">Келесі қадам</div><h2>Нақты ауылға бейімделген жоба қажет пе?</h2><p>Ауыл атауы, карта, үйлердің орналасуы және қолжетімді спутниктік оператор анықталғаннан кейін техникалық шешім мен смета нақтыланады.</p></div><a class="btn" href="mailto:info@example.kz?subject=Сымсыз%20интернет%20жобасы">Жоба бойынша сұрау</a></div></div>
+</section>
+</main>
+<footer><div class="wrap"><div><b>АУЫЛҒА ИНТЕРНЕТ</b><br>Ауылдық аумақтарды цифрландыру жобасы</div><div>Ақпараттық таныстырылым. Барлық техникалық және қаржылық көрсеткіштер алдын ала.</div></div></footer>
+</body></html>
